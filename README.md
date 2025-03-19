@@ -166,6 +166,8 @@ You can [cite the list](https://zenodo.org/record/5855972#.YeQUyFjMI-Q) and rais
 | Adversarial Machine Learning | Research on AI's vulnerability to misleading inputs. | <details><summary>Show Details</summary>Focuses on adversarial examples that mislead AI models, with research into defenses like adversarial training and Defense-GAN.</details> | [OpenAI Blog](https://blog.openai.com/adversarial-example-research/) |
 | Towards Truthful Language Models | Improving factual accuracy in language models. | <details><summary>Show Details</summary>Language models like GPT-3 are prone to "hallucinate" information. Research is being done to make them cite sources for better factual accuracy evaluation.</details> | [OpenAI Blog](https://openai.com/blog/improving-factual-accuracy/) |
 
+[Protective Optimization Technologies](https://blog.acolyer.org/2020/02/05/protective-optimization-technologies/) - Technological tools and interventions that protest, contest, or counteract awful AI systems. A recent [academic paper (in FAT* 2020)](https://arxiv.org/abs/1806.02711) has compiled list of such technologies and showed how to build them.
+
 ## Contestational tech projects
 
 > These open-source projects try to spur discourse, offer protection or awareness to awful AI
